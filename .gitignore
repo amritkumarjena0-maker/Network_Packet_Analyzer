@@ -1,0 +1,29 @@
+
+# Java compiled files
+*.class
+
+# Build output
+out/
+bin/
+build/
+
+# VS Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated reports
+output/*.txt
